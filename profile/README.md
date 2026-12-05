@@ -30,6 +30,7 @@ Controllers find ShieldLED devices on the network by **mDNS** and drive them ove
 | **C** | [libshieldnet](https://github.com/shieldled/libshieldnet) | Portable C11 implementation of ShieldNet v1, device and client roles |
 | **C** | [libshieldnet-client](https://github.com/shieldled/libshieldnet-client) | C11 client: discover devices over mDNS and stream pixel frames, on Linux and Windows |
 | **Go** | [goshieldnet](https://github.com/shieldled/goshieldnet) | Go implementation of ShieldNet v1: client, discovery, application payloads and transport |
+| **Python** | [pyshieldnet](https://github.com/shieldled/pyshieldnet) | Python client: discover, control and stream pixels to devices, plus a device emulator for tests (`pip install pyshieldnet`) |
 | **Example** | [shieldnet-example](https://github.com/shieldled/shieldnet-example) | A virtual LED panel in the browser and a Go sender that streams video to it over ShieldNet |
 
 ---
