@@ -33,6 +33,8 @@ Controllers find ShieldLED devices on the network by **mDNS** and drive them ove
 | **Python** | [pyshieldnet](https://github.com/shieldled/pyshieldnet) | Python client: discover, control and stream pixels to devices, plus a device emulator for tests (`pip install pyshieldnet`) |
 | **Example** | [shieldnet-example](https://github.com/shieldled/shieldnet-example) | A virtual LED panel in the browser and a Go sender that streams video to it over ShieldNet |
 | **Hardware** | [reference-board](https://github.com/shieldled/reference-board) | ESP32-S3 reference board: a four-channel WS281x / SK6812 LED controller in KiCad, orderable fully assembled (CERN-OHL-P-2.0) |
+| **Firmware** | [reference-board-firmware](https://github.com/shieldled/reference-board-firmware) | ESP-IDF firmware that makes the reference board a ShieldNet device: setup from a phone, a control page and an HTTP API |
+| **Tool** | [sled-stream](https://github.com/shieldled/sled-stream) | Stream video, cameras or the screen to a ShieldLED device, with LED mapping for matrices, strips and rings (Python, on pyshieldnet) |
 
 ---
 
