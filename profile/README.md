@@ -38,7 +38,7 @@ Guides, tutorials and references for everything below are at
 | **Example** | [shieldnet-example](https://github.com/shieldled/shieldnet-example) | A virtual LED panel in the browser and a Go sender that streams video to it over ShieldNet |
 | **Examples** | [oss-examples](https://github.com/shieldled/oss-examples) | Tested example code for the guides on [oss.shieldled.com](https://oss.shieldled.com): ShieldNet controllers in Python, C and Go, a device, and testing without hardware |
 | **Hardware** | [reference-board](https://github.com/shieldled/reference-board) | ESP32-S3 reference board: a four-channel WS281x / SK6812 LED controller in KiCad, orderable fully assembled (CERN-OHL-P-2.0) |
-| **Firmware** | [reference-board-firmware](https://github.com/shieldled/reference-board-firmware) | ESP-IDF firmware that makes the reference board a ShieldNet device: setup from a phone, a control page and an HTTP API |
+| **Firmware** | [reference-board-firmware](https://github.com/shieldled/reference-board-firmware) | ESP-IDF firmware that makes the reference board a ShieldNet device: setup from a phone, a control page, an HTTP API, and recording and playback from the SD card. Latest: [1.1.0](https://github.com/shieldled/reference-board-firmware/releases/tag/v1.1.0) |
 | **Tool** | [sled-stream](https://github.com/shieldled/sled-stream) | Stream video, cameras or the screen to a ShieldLED device, with LED mapping for matrices, strips and rings (Python, on pyshieldnet) |
 
 ---
